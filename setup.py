@@ -44,7 +44,7 @@ setuptools.setup(
     ],
     extras_require={
         "dev": [
-            "pylint==3.1.0",
+            "pylint==4.0.9",
         ],
     },
     package_dir={'': 'src'},
